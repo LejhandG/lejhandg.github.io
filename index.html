@@ -73,7 +73,7 @@
           "worksFor": { "@id": "https://lejhandg.github.io/#vichar" },
           "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
           "knowsAbout": ["Operations Management", "Sponsorship Sales", "Community Building", "Event Operations", "Brand Building", "Discord Bot Development", "JavaScript", "Figma"],
-          "award": ["Rank 2 in Year 1", "Best Student Award 2024–25", "Certificate of Topper", "McKinsey Forward Program 2025", "Aspire Leaders Program 2025"],
+          "award": ["Rank 2 in Year 1", "Best Student Award 2024–25", "Certificate of Topper", "Silver Medalist - BCA", "McKinsey Forward Program 2025", "Aspire Leaders Program 2025"],
           "sameAs": [
             "https://linkedin.com/in/dhruvbhanu",
             "https://lejhandg.github.io/"
@@ -1475,6 +1475,41 @@
                             </svg>
                                 <p class="font-typewriter text-[0.65rem] text-ink/70 mt-2 font-bold">BCA Graduate</p>
                                 <p class="font-typewriter text-[0.5rem] text-ink/40">S.K. Somaiya</p>
+                            </div>
+                            <div class="flex flex-col items-center text-center reveal-stagger" style="--final-rot: 1.5deg;">
+                                <svg class="stamp-svg" viewBox="0 0 120 120" style="color:#6b7280; transform:rotate(2.5deg);" aria-hidden="true" focusable="false">
+                                <defs>
+                                    <filter id="distress-40" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feTurbulence type="fractalNoise" baseFrequency="0.09 0.11" numOctaves="3" seed="40" result="noise"/>
+                                        <feDisplacementMap in="SourceGraphic" in2="noise" scale="4.5" xChannelSelector="R" yChannelSelector="G"/>
+                                    </filter>
+                                    <filter id="distress-ghost-40" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feTurbulence type="fractalNoise" baseFrequency="0.07 0.09" numOctaves="2" seed="120" result="noise"/>
+                                        <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+                                    </filter>
+                                    <path id="arc-40" d="M 26 60 A 34 34 0 0 1 94 60"/>
+                                </defs>
+
+                                <!-- ghost double-strike -->
+                                <g filter="url(#distress-ghost-40)" opacity="0.14" transform="rotate(2 60 60)">
+                                    <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <circle cx="60" cy="60" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                </g>
+
+                                <!-- main strike -->
+                                <g filter="url(#distress-40)" opacity="0.9">
+                                    <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <circle cx="60" cy="60" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                    <circle cx="60" cy="60" r="44.6" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2 3" opacity="0.55"/>
+                                    <text font-family="'Courier Prime', monospace" font-size="8" font-weight="700" fill="currentColor" letter-spacing="2.5">
+                                        <textPath href="#arc-40" startOffset="50%" text-anchor="middle">SILVER MEDALIST</textPath>
+                                    </text>
+                                    <text x="60" y="68" text-anchor="middle" font-family="'Courier Prime', monospace" font-size="24" font-weight="700" fill="currentColor">BCA</text>
+                                    <text x="60" y="92" text-anchor="middle" font-family="'Courier Prime', monospace" font-size="6.5" font-weight="700" fill="currentColor" letter-spacing="1.5" opacity="0.85">S.K. SOMAIYA</text>
+                                </g>
+                            </svg>
+                                <p class="font-typewriter text-[0.65rem] text-ink/70 mt-2 font-bold">Silver Medalist</p>
+                                <p class="font-typewriter text-[0.5rem] text-ink/40">BCA</p>
                             </div>
                         </div>
                     </section>
