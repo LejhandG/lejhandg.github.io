@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "capital-one-aws-devops-transformation",
+    "title": "Capital One's AWS & DevOps Transformation: 1,300% Deployment Velocity",
+    "tag": "17-Page Case Study",
+    "date": "2026-04-13",
+    "pinned": true,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7438505788655951872/",
+    "summary": "How transitioning to AWS and automating CI/CD pipelines helped Capital One increase deployment frequency by 1,300%.",
+    "keywords": [
+      "Capital One AWS case study",
+      "DevOps transformation",
+      "CI/CD pipeline automation",
+      "Operations & Growth Portfolio India"
+    ],
+    "paragraphs": [
+      "An operational and architectural teardown of Capital One's cloud and DevOps transformation — examining how a legacy banking institution exited on-premise data centers, moved to AWS, and automated its CI/CD delivery pipeline.",
+      "The standout operational takeaway: by pairing cloud infrastructure with automated testing, deployment governance, and cross-functional engineering ownership, Capital One increased deployment frequency by 1,300% while tightening reliability and security controls.",
+      "The full 17-page PDF breakdown covers migration sequencing, organizational design, risk management, and what non-bank operators can borrow when migrating legacy systems (like CMS or ops tooling) onto modern infrastructure."
+    ]
+  },
+  {
+    "slug": "cat-vs-hbs-stanford-admissions-gap",
+    "title": "The Admissions Gap: Why CAT, HBS & Stanford Count Completely Different Things",
+    "tag": "4-Page Data Teardown",
+    "date": "2026-12-07",
+    "pinned": true,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535551963820855296/",
+    "summary": "Dissecting 2.44 lakh CAT takers vs. Harvard Business School and Stanford GSB work-experience models — and three structural fixes with real trade-offs.",
+    "keywords": [
+      "CAT vs HBS acceptance rate",
+      "IIM Ahmedabad vs Harvard MBA",
+      "MBA admissions gap India",
+      "strategy teardown"
+    ],
+    "paragraphs": [
+      "About 2.44 lakh people sat CAT on 29 November. HBS had 7,682 applications for an enrolled class of 906. Those numbers count different things.",
+      "CAT is one national exam that the IIMs use for entry, and one score lets a candidate apply to many institutes. HBS and Stanford count applications to one school each: about 8.5 per enrolled student at HBS and 13.5 at Stanford (5,876 for 436). These are not acceptance rates. Neither school publishes how many offers it makes.",
+      "Work experience differs too. HBS's enrolled Class of 2028 averages five years. IIM Ahmedabad's 2026-28 PGP batch averages 24 months, and 77% joined with prior work experience.",
+      "I suspect the competition comes from how many graduates treat the MBA as the default next step. Engineers, commerce graduates, economists and lawyers can all sit the same exam.",
+      "Three fixes, each with a cost: (1) Require two years of work experience — richer classrooms, but freshers lose access. (2) Add more good seats — a seat isn't a school; faculty and placements take decades. (3) Build better routes for other degrees (statistics, economics, design, law) — it only works if recruiters hire for them."
+    ]
+  },
+  {
+    "slug": "youtube-india-creator-membership-math",
+    "title": "YouTube India's Creator Membership Math: Who Really Wins the ₹6 Cr/Month Deal?",
+    "tag": "Unit Economics Note",
+    "date": "2026-12-06",
+    "pinned": true,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7534179764698308608/",
+    "summary": "Breaking down Samay Raina's 1M YouTube channel members (~₹6 Cr/month) and why YouTube's 30% platform cut creates an asymmetric win.",
+    "keywords": [
+      "YouTube India membership revenue",
+      "creator economy unit economics",
+      "Samay Raina YouTube membership math",
+      "media growth strategy"
+    ],
+    "paragraphs": [
+      "₹6 crore a month is roughly what Samay Raina is bringing in from YouTube memberships. But have you thought about who's happier about that than Samay himself?",
+      "YouTube reported 25%+ YoY growth in Indian membership revenue. It's not the largest chunk of their income yet, but no one can deny it is one of the fastest-growing segments of the Creator Economy YouTube has seen.",
+      "Samay Raina has 1 million members (10 lakh) on his channel. Staying on the lower end with the cheapest ₹59/month tier (rounded to ₹60 for clean math), 10,00,000 × ₹60 equals ₹6 crore a month.",
+      "Out of that, YouTube directly takes a 30% platform cut and pays the creator 70%. From a single creator alone, YouTube is clearing roughly ₹1.8 crore a month — before even counting Super Chats, gifts, and every other major Indian creator running memberships."
+    ]
+  },
+  {
+    "slug": "ai-slop-instagram-reels-youtube-shorts",
+    "title": "Are Instagram Reels & YouTube Shorts Turning Into Pure AI Slop?",
+    "tag": "Media & Platform Note",
+    "date": "2026-12-12",
+    "pinned": false,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7537137121556422658/",
+    "summary": "21% of Shorts shown to a fresh YouTube account in a Kapwing test were AI-generated. Why mass-churned scripts are eroding short-form feeds.",
+    "keywords": [
+      "AI slop YouTube Shorts",
+      "Instagram Reels AI moderation",
+      "short-form content strategy",
+      "Vichar Media"
+    ],
+    "paragraphs": [
+      "Instagram and YouTube are banning all AI reels — or I wish so. It feels like everyone on YouTube and Instagram is teaching how to earn money by mass-posting reels and animations churned out with AI tools, slowly turning both feeds into pure AI slop.",
+      "Four years after ChatGPT launched, an October 2025 test by Kapwing found that 104 of the first 500 Shorts shown to a newly created YouTube account were AI-generated. That's 21%.",
+      "If you've noticed a repetitive pattern in recent animations and scripts on YouTube Shorts and Instagram Reels, it's because identical templates are being mass-generated at near-zero cost — raising the premium on original human research, voice, and accountability."
+    ]
+  },
+  {
+    "slug": "why-linkedin-is-turning-into-instagram-short-video",
+    "title": "Is LinkedIn Turning Into Instagram? 4 Theories Behind the Short-Video Push",
+    "tag": "Platform Strategy",
+    "date": "2026-12-10",
+    "pinned": false,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536385552925937664/",
+    "summary": "Four strategic drivers behind LinkedIn's short-video feed and navbar push: session time, the creator economy (+36% YoY uploads), distribution lock-in, and pre-roll ad monetization.",
+    "keywords": [
+      "LinkedIn short video strategy",
+      "creator economy India",
+      "B2B content growth",
+      "platform monetization"
+    ],
+    "paragraphs": [
+      "Instagram isn't buying LinkedIn, but LinkedIn is surely turning into one — short videos are showing up in the feed, recommendations, and the bottom navbar.",
+      "Four theories on why it's happening: (1) Time spent on app — short video hooks users far longer than text-only corporate clichés, pushing up average session duration.",
+      "(2) The creator economy — LinkedIn reported video uploads were up 36% year-on-year in early 2025, and the platform wants to ride that wave.",
+      "(3) Established professional distribution — giving educational and business creators an existing high-intent audience.",
+      "(4) Monetization — ads, sponsorships, affiliates, and pre-roll video ads (which LinkedIn began testing with select US creators in October)."
+    ]
+  },
+  {
+    "slug": "human-psychology-in-marketing-anchoring-decoy-effect",
+    "title": "Why Applied Human Psychology Is the One Skill AI Can't Replace",
+    "tag": "Behavioral Strategy",
+    "date": "2026-11-29",
+    "pinned": false,
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7531299834419580928/",
+    "summary": "Why Scarcity, Anchoring, and the Decoy Effect keep working even when buyers know the trick — and how pairing psychology with marketing or ops compounds outcomes.",
+    "keywords": [
+      "behavioral psychology in marketing",
+      "anchoring effect",
+      "decoy effect",
+      "growth strategy India"
+    ],
+    "paragraphs": [
+      "A crossed-out price and a limited-stock badge both work on the same underlying mechanism: how people actually decide.",
+      "Understanding people and applying human psychology well may be the single highest-leverage skill today — even more than marketing or communication on their own. Combine psychology with sales, marketing, or operations and you consistently outperform standard playbooks.",
+      "The Scarcity Effect, Anchoring Effect, and Decoy Effect show up everywhere. Even as aware consumers who recognize a crossed-out 'SALE' anchor or a decoy pricing tier, our brains still respond to the framing."
+    ]
+  }
+]

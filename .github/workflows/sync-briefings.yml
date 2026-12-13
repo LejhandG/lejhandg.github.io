@@ -1,0 +1,66 @@
+name: Auto-Sync LinkedIn Briefings & SEO
+
+on:
+  schedule:
+    # Runs every day at 06:00 UTC (11:30 AM IST)
+    - cron: '0 6 * * *'
+  push:
+    paths:
+      - 'briefings/posts.json'
+      - 'scripts/build-briefings.mjs'
+  repository_dispatch:
+    # Instant webhook trigger from Make.com / Zapier / n8n / Apple Shortcut
+    types: [linkedin_post]
+  workflow_dispatch:
+    # Optional manual publish directly from GitHub web/mobile app
+    inputs:
+      title:
+        description: 'Post headline (optional if syncing from feed)'
+        required: false
+        type: string
+      body:
+        description: 'Post text (separate paragraphs with blank lines)'
+        required: false
+        type: string
+      linkedinUrl:
+        description: 'Original LinkedIn post URL'
+        required: false
+        type: string
+      tag:
+        description: 'Badge label (e.g., Strategy Teardown, Unit Economics)'
+        required: false
+        default: 'Field Briefing'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-briefings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build briefing pages, update homepage SEO & regenerate sitemap
+        env:
+          LINKEDIN_FEED_URL: ${{ secrets.LINKEDIN_FEED_URL }}
+          INCOMING_POST_JSON: ${{ github.event_name == 'repository_dispatch' && toJson(github.event.client_payload) || (github.event_name == 'workflow_dispatch' && github.event.inputs.title != '' && toJson(github.event.inputs) || '') }}
+        run: node scripts/build-briefings.mjs
+
+      - name: Commit & push auto-generated briefings and sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add briefings/ index.html sitemap.xml
+          if git diff --staged --quiet; then
+            echo "No new briefings or SEO changes to commit."
+          else
+            git commit -m "chore(seo): auto-sync briefings & regenerate sitemap"
+            git push
+          fi
