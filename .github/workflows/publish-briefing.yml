@@ -1,0 +1,78 @@
+name: Publish Briefing & LinkedIn Post (Official API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: 'Briefing headline (becomes page <h1> & auto-slug)'
+        required: true
+        type: string
+      body:
+        description: 'Full post text (published live to LinkedIn + your briefing page)'
+        required: true
+        type: string
+      tag:
+        description: 'Category badge (e.g. Operations Note, Strategy Teardown, Unit Economics)'
+        required: false
+        default: 'Field Briefing'
+        type: string
+      keywords:
+        description: 'Optional comma-separated SEO keywords'
+        required: false
+        type: string
+      publishToLinkedin:
+        description: 'Publish live to your LinkedIn profile via Official API'
+        required: false
+        default: true
+        type: boolean
+      includeBriefingLink:
+        description: 'Append dhruvb.is-a.dev/briefings/<slug>/ link inside the LinkedIn post'
+        required: false
+        default: false
+        type: boolean
+      pinned:
+        description: 'Pin this briefing to the top 3 cards on your homepage'
+        required: false
+        default: false
+        type: boolean
+  repository_dispatch:
+    # Instant trigger from Apple Shortcut / HTTP Shortcuts / Make.com
+    types: [publish_briefing]
+  push:
+    paths:
+      - 'briefings/posts.json'
+      - 'scripts/publish-briefing.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish to LinkedIn API & generate dynamic SEO briefing + sitemap
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_API_VERSION: '202611'
+          INCOMING_POST_JSON: ${{ github.event_name == 'repository_dispatch' && toJson(github.event.client_payload) || (github.event_name == 'workflow_dispatch' && toJson(github.event.inputs) || '') }}
+        run: node scripts/publish-briefing.mjs
+
+      - name: Commit & push dynamic briefing page, index.html & sitemap.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add briefings/ index.html sitemap.xml
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "feat(briefings): publish dynamic LinkedIn briefing & update SEO sitemap"
+            git push
+          fi

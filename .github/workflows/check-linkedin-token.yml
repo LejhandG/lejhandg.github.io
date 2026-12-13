@@ -1,0 +1,21 @@
+name: Check LinkedIn API Token Health
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Checks on the 1st and 15th of each month at 06:00 UTC so you get an email alert if your 60-day token expires
+    - cron: '0 6 1,15 * *'
+
+jobs:
+  verify-token:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Verify Official LinkedIn API token via /v2/userinfo
+        env:
+          ACTION_MODE: check_token
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+        run: node scripts/publish-briefing.mjs
